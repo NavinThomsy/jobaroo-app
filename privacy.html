@@ -13,8 +13,8 @@
 <header><img src="icon.png" alt=""><a href="./">Jobaroo</a></header>
 <main>
 <h1>Privacy policy</h1>
-<p class="dim">Last updated: December 23, 2026</p>
-<p>Jobaroo stores your information on your own computer. It has no server, no account, no ads and no usage tracking. The developer never receives your jobs, your resume or your Google data.</p>
+<p class="dim">Last updated: December 24, 2026</p>
+<p>This page covers the Windows app and the <a href="#web">web version</a>. Jobaroo stores your information on your own devices. It has no account, no ads and no usage tracking, and no server that receives your information. The developer never receives your jobs, your resume or your Google data.</p>
 <h2>What is stored on your computer</h2>
 <p>Your jobs, resume and settings are saved in a database in your Windows user folder. If you sign in with Google, your sign-in is saved there too, encrypted by Windows for your account. If you use backups or sync between devices, Jobaroo also saves an ID for your Google account, to notice when you sign in with another one.</p>
 <p>If you sync between devices, your computer also keeps a copy of what your other devices sent, and older versions of text that was replaced by a newer one, so that you can bring it back.</p>
@@ -38,12 +38,24 @@
 <p>When you add a job by its link, including a link you type into the sheet, Jobaroo opens that page or the job site's public listing to read the details. The site sees a normal visit from your internet address.</p>
 <p>The browser button reads the page you are on only when you click it, and sends it only to the Jobaroo app on the same computer.</p>
 <p>Once a day, Jobaroo asks GitHub whether there is a newer version. GitHub sees your internet address, but nothing about you or your jobs is sent. You can turn this off in Settings.</p>
+<h2 id="web">The web version</h2>
+<p>The web version runs in your browser, on a computer or a phone. Your jobs are saved in that browser, not on a website. You can use it without Google.</p>
+<ul>
+<li>The browser also keeps your choices for how the app looks, and older versions of text that a sync replaced.</li>
+<li>If you connect Google Drive, the web version becomes one of your syncing devices. It asks for the same single permission, and saves and reads the sync files described above, in the same folder. Its device name is the kind of browser and system, such as Chrome on Android.</li>
+<li>While you use sync, the browser also keeps an ID for your Google account and a copy of what your other devices sent. That copy includes your resume if it is in your sync files. The web version does not show the resume, but passes it on in its own sync file.</li>
+<li>Google gives the web version access for about an hour at a time. That access is kept only while the page is open and is never saved.</li>
+<li>The web version makes no Google Sheet and no backups, and does not open job pages to read them. A posting opens only when you click its link.</li>
+<li>The page itself is delivered by Cloudflare. Like any website host, Cloudflare sees your internet address and which browser you use, but not your jobs. It handles this under <a href="https://www.cloudflare.com/privacypolicy/">its own privacy policy</a>.</li>
+<li>Google's sign-in is loaded from Google when you open Settings, and each time you open the app while Google Drive is connected. Google then sees a visit from your internet address.</li>
+</ul>
+<p>Click Clear in the web version's settings to remove your jobs and everything from syncing from that browser. Disconnect only stops syncing there. Neither one deletes files from your Drive. A browser may also remove saved data by itself, for example when it runs out of space, so connect Google Drive or export your jobs if you want to keep them.</p>
 <h2>Signing out and deleting</h2>
 <ul>
-<li>Click Sign out in Jobaroo's settings to end its access to Google. You can also remove it in your <a href="https://myaccount.google.com/connections">Google Account</a>.</li>
+<li>Click Sign out in the Windows app's settings to end its access to Google. You can also remove it in your <a href="https://myaccount.google.com/connections">Google Account</a>.</li>
 <li>Your sheet, your backups and your sync files stay in your Drive until you delete them there. Turning backups or syncing off or signing out does not remove them. In Settings you can remove a device you no longer use, which moves its file to your Drive's trash.</li>
 <li>If you sync between devices, deleting a job deletes it on all of them.</li>
-<li>Your jobs stay on your computer until you delete them in the app or delete the Jobaroo data folder.</li>
+<li>Jobs in the Windows app stay on your computer until you delete them in the app or delete the Jobaroo data folder.</li>
 </ul>
 <h2>Changes and questions</h2>
 <p>If Jobaroo starts to handle data differently, this page will be updated first. To ask a question, <a href="https://github.com/NavinThomsy/jobaroo-app/issues">open an issue on GitHub</a>. Issues are public, so leave out personal details.</p>
